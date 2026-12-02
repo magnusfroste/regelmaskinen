@@ -129,7 +129,7 @@ function rita(w, h) {
     const antal = u.a * k + u.b;
     const kol = Math.max(1, Math.ceil(Math.sqrt(antal)));
     const rad = Math.ceil(antal / kol);
-    const cell = Math.min((boxW - 14) / kol, (boxH - 46) / rad, 34);
+    const cell = Math.min((boxW - 18) / kol, (boxH - 46) / rad, 58);
     const cx = margX + (k - 0.5) * boxW;
     const cy = margTop + (boxH - 40) / 2;
     ritaRutor(cx, cy, antal, cell, ink, papper, gron);
