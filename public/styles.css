@@ -89,3 +89,8 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
   #fragText{font-size:1rem}
   .svarKnapp{min-height:56px}
 }
+/* Years 7–9: no Kotten figure in the app */
+#startkotte,#kotte,#rutaKotte{display:none}
+
+/* Skolappar's Kotten sits in the top-left corner: on a narrow screen the start screen begins below its 80 × 80 px */
+@media (max-width:600px){.startinre{padding-top:72px}}
